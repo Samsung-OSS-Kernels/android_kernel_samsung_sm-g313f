@@ -1,0 +1,1 @@
+cmd_fs/nfs/nfsv3.o := /media/extrahdd/AND3_CAM_KJK_OPENSOURCE-VIVALTOLTE_1718/MAIN/Blue/EOS2/android/prebuilts/gcc/linux-x86/arm/arm-eabi-4.6/bin/arm-eabi-ld -EL    -r -o fs/nfs/nfsv3.o fs/nfs/nfs3super.o fs/nfs/nfs3client.o fs/nfs/nfs3proc.o fs/nfs/nfs3xdr.o 

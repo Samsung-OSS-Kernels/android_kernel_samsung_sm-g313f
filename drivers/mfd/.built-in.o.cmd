@@ -1,0 +1,1 @@
+cmd_drivers/mfd/built-in.o :=  /media/extrahdd/AND3_CAM_KJK_OPENSOURCE-VIVALTOLTE_1718/MAIN/Blue/EOS2/android/prebuilts/gcc/linux-x86/arm/arm-eabi-4.6/bin/arm-eabi-ld -EL    -r -o drivers/mfd/built-in.o drivers/mfd/d2153-core.o drivers/mfd/d2153-i2c.o drivers/mfd/d2153-irq.o drivers/mfd/d2153-hwsemp.o drivers/mfd/rt8973.o drivers/mfd/mfd-core.o 

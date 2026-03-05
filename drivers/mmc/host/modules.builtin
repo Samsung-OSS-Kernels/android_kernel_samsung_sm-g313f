@@ -1,0 +1,2 @@
+kernel/drivers/mmc/host/renesas_mmcif.ko
+kernel/drivers/mmc/host/renesas_sdhi.ko

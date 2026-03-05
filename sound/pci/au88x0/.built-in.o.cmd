@@ -1,0 +1,1 @@
+cmd_sound/pci/au88x0/built-in.o :=  rm -f sound/pci/au88x0/built-in.o; /media/extrahdd/AND3_CAM_KJK_OPENSOURCE-VIVALTOLTE_1718/MAIN/Blue/EOS2/android/prebuilts/gcc/linux-x86/arm/arm-eabi-4.6/bin/arm-eabi-ar rcsD sound/pci/au88x0/built-in.o

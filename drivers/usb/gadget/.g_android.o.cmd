@@ -1,0 +1,1 @@
+cmd_drivers/usb/gadget/g_android.o := /media/extrahdd/AND3_CAM_KJK_OPENSOURCE-VIVALTOLTE_1718/MAIN/Blue/EOS2/android/prebuilts/gcc/linux-x86/arm/arm-eabi-4.6/bin/arm-eabi-ld -EL    -r -o drivers/usb/gadget/g_android.o drivers/usb/gadget/android.o 

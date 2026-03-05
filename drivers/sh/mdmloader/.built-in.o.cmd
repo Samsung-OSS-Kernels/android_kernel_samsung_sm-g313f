@@ -1,0 +1,1 @@
+cmd_drivers/sh/mdmloader/built-in.o :=  /media/extrahdd/AND3_CAM_KJK_OPENSOURCE-VIVALTOLTE_1718/MAIN/Blue/EOS2/android/prebuilts/gcc/linux-x86/arm/arm-eabi-4.6/bin/arm-eabi-ld -EL    -r -o drivers/sh/mdmloader/built-in.o drivers/sh/mdmloader/renesas_soc_modem_loader.o drivers/sh/mdmloader/renesas_soc_modem_reset.o 
