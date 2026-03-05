@@ -1,0 +1,2 @@
+kernel/drivers/rtc/rtc-u2.ko
+kernel/drivers/rtc/rtc-d2153.ko

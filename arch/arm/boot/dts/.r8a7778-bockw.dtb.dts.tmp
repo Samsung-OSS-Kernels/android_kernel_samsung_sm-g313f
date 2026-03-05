@@ -1,0 +1,21 @@
+# 1 "arch/arm/boot/dts/r8a7778-bockw.dts"
+# 1 "<built-in>"
+# 1 "<command-line>"
+# 1 "arch/arm/boot/dts/r8a7778-bockw.dts"
+# 17 "arch/arm/boot/dts/r8a7778-bockw.dts"
+/dts-v1/;
+/include/ "r8a7778.dtsi"
+
+/ {
+ model = "bockw";
+ compatible = "renesas,bockw", "renesas,r8a7778";
+
+ chosen {
+  bootargs = "console=ttySC0,115200 ignore_loglevel ip=dhcp root=/dev/nfs";
+ };
+
+ memory {
+  device_type = "memory";
+  reg = <0x60000000 0x10000000>;
+ };
+};

@@ -1,0 +1,1 @@
+cmd_drivers/leds/built-in.o :=  /media/extrahdd/AND3_CAM_KJK_OPENSOURCE-VIVALTOLTE_1718/MAIN/Blue/EOS2/android/prebuilts/gcc/linux-x86/arm/arm-eabi-4.6/bin/arm-eabi-ld -EL    -r -o drivers/leds/built-in.o drivers/leds/led-core.o drivers/leds/led-class.o drivers/leds/led-triggers.o drivers/leds/trigger/built-in.o 

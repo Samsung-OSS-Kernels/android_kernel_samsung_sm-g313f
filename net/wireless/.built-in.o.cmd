@@ -1,0 +1,1 @@
+cmd_net/wireless/built-in.o :=  /media/extrahdd/AND3_CAM_KJK_OPENSOURCE-VIVALTOLTE_1718/MAIN/Blue/EOS2/android/prebuilts/gcc/linux-x86/arm/arm-eabi-4.6/bin/arm-eabi-ld -EL    -r -o net/wireless/built-in.o net/wireless/cfg80211.o net/wireless/wext-core.o net/wireless/wext-proc.o 

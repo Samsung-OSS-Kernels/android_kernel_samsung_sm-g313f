@@ -1,0 +1,1 @@
+cmd_drivers/pinctrl/sh-pfc/built-in.o :=  /media/extrahdd/AND3_CAM_KJK_OPENSOURCE-VIVALTOLTE_1718/MAIN/Blue/EOS2/android/prebuilts/gcc/linux-x86/arm/arm-eabi-4.6/bin/arm-eabi-ld -EL    -r -o drivers/pinctrl/sh-pfc/built-in.o drivers/pinctrl/sh-pfc/sh-pfc.o drivers/pinctrl/sh-pfc/pfc-r8a7373.o 

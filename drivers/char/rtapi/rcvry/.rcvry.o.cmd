@@ -1,0 +1,1 @@
+cmd_drivers/char/rtapi/./rcvry/rcvry.o := /media/extrahdd/AND3_CAM_KJK_OPENSOURCE-VIVALTOLTE_1718/MAIN/Blue/EOS2/android/prebuilts/gcc/linux-x86/arm/arm-eabi-4.6/bin/arm-eabi-ld -EL    -r -o drivers/char/rtapi/./rcvry/rcvry.o drivers/char/rtapi/./rcvry/./rcvry_drv_main.o 

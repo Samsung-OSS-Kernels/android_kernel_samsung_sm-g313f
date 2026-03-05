@@ -1,0 +1,26 @@
+# 1 "arch/arm/boot/dts/r8a7790-lager.dts"
+# 1 "<built-in>"
+# 1 "<command-line>"
+# 1 "arch/arm/boot/dts/r8a7790-lager.dts"
+# 11 "arch/arm/boot/dts/r8a7790-lager.dts"
+/dts-v1/;
+/include/ "r8a7790.dtsi"
+
+/ {
+ model = "Lager";
+ compatible = "renesas,lager", "renesas,r8a7790";
+
+ chosen {
+  bootargs = "console=ttySC6,115200 ignore_loglevel";
+ };
+
+ memory@40000000 {
+  device_type = "memory";
+  reg = <0 0x40000000 0 0x80000000>;
+ };
+
+ lbsc {
+  #address-cells = <1>;
+  #size-cells = <1>;
+ };
+};

@@ -1,0 +1,15 @@
+kernel/drivers/input/input-core.ko
+kernel/drivers/input/ff-memless.ko
+kernel/drivers/input/input-polldev.ko
+kernel/drivers/input/evdev.ko
+kernel/drivers/input/keyboard/atkbd.ko
+kernel/drivers/input/keyboard/gpio_keys.ko
+kernel/drivers/input/misc/d2153_onkey.ko
+kernel/drivers/input/misc/keychord.ko
+kernel/drivers/input/misc/uinput.ko
+kernel/drivers/input/touchscreen/ist30xxb/ist30xxb.ko
+kernel/drivers/input/touchscreen/ist30xxb/ist30xxb_update.ko
+kernel/drivers/input/touchscreen/ist30xxb/ist30xxb_tracking.ko
+kernel/drivers/input/touchscreen/ist30xxb/ist30xxb_misc.ko
+kernel/drivers/input/touchscreen/ist30xxb/ist30xxb_sys.ko
+kernel/drivers/input/touchscreen/ist30xxb/ist30xxb_sec.ko

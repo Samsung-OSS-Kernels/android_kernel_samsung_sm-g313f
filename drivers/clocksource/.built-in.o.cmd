@@ -1,0 +1,1 @@
+cmd_drivers/clocksource/built-in.o :=  /media/extrahdd/AND3_CAM_KJK_OPENSOURCE-VIVALTOLTE_1718/MAIN/Blue/EOS2/android/prebuilts/gcc/linux-x86/arm/arm-eabi-4.6/bin/arm-eabi-ld -EL    -r -o drivers/clocksource/built-in.o drivers/clocksource/sh_cmt_of.o drivers/clocksource/em_sti.o drivers/clocksource/mmio.o 

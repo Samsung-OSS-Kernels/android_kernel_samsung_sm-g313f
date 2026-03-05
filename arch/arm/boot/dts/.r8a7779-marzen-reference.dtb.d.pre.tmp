@@ -1,0 +1,2 @@
+r8a7779-marzen-reference.o: \
+ arch/arm/boot/dts/r8a7779-marzen-reference.dts

@@ -1,0 +1,3 @@
+kernel/drivers/input/misc/d2153_onkey.ko
+kernel/drivers/input/misc/keychord.ko
+kernel/drivers/input/misc/uinput.ko

@@ -1,0 +1,1 @@
+cmd_drivers/input/misc/built-in.o :=  /media/extrahdd/AND3_CAM_KJK_OPENSOURCE-VIVALTOLTE_1718/MAIN/Blue/EOS2/android/prebuilts/gcc/linux-x86/arm/arm-eabi-4.6/bin/arm-eabi-ld -EL    -r -o drivers/input/misc/built-in.o drivers/input/misc/d2153_onkey.o drivers/input/misc/keychord.o drivers/input/misc/uinput.o 

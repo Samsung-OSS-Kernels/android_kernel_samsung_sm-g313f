@@ -1,0 +1,1 @@
+cmd_sound/usb/usx2y/built-in.o :=  rm -f sound/usb/usx2y/built-in.o; /media/extrahdd/AND3_CAM_KJK_OPENSOURCE-VIVALTOLTE_1718/MAIN/Blue/EOS2/android/prebuilts/gcc/linux-x86/arm/arm-eabi-4.6/bin/arm-eabi-ar rcsD sound/usb/usx2y/built-in.o
