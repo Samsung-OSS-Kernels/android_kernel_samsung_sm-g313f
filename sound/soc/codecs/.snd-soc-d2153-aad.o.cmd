@@ -1,0 +1,1 @@
+cmd_sound/soc/codecs/snd-soc-d2153-aad.o := /media/extrahdd/AND3_KK_KJK_VIVALTOLTE_OPENSOURCE/PROD/VIVALTOLTE/SM-G313F_MEA_JT/android/prebuilts/gcc/linux-x86/arm/arm-eabi-4.6/bin/arm-eabi-ld -EL    -r -o sound/soc/codecs/snd-soc-d2153-aad.o sound/soc/codecs/d2153_aad.o 

@@ -1,0 +1,1 @@
+cmd_drivers/pinctrl/sh-pfc/built-in.o :=  /media/extrahdd/AND3_KK_KJK_VIVALTOLTE_OPENSOURCE/PROD/VIVALTOLTE/SM-G313F_MEA_JT/android/prebuilts/gcc/linux-x86/arm/arm-eabi-4.6/bin/arm-eabi-ld -EL    -r -o drivers/pinctrl/sh-pfc/built-in.o drivers/pinctrl/sh-pfc/sh-pfc.o drivers/pinctrl/sh-pfc/pfc-r8a7373.o 

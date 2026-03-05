@@ -1,0 +1,10 @@
+r8a7373-loganlte-secureos.o: \
+ arch/arm/boot/dts/r8a7373-loganlte-secureos.dts \
+ arch/arm/boot/dts/../../mach-shmobile/include/mach/memory-r8a7373.h \
+ arch/arm/boot/dts/r8a7373-loganlte.dts arch/arm/boot/dts/r8a7373.dtsi \
+ arch/arm/boot/dts/u2-common.dtsi \
+ /media/extrahdd/AND3_KK_KJK_VIVALTOLTE_OPENSOURCE/PROD/VIVALTOLTE/SM-G313F_MEA_JT/android/kernel/eos2/3.10.17/arch/arm/boot/dts/include/dt-bindings/interrupt-controller/arm-gic.h \
+ /media/extrahdd/AND3_KK_KJK_VIVALTOLTE_OPENSOURCE/PROD/VIVALTOLTE/SM-G313F_MEA_JT/android/kernel/eos2/3.10.17/arch/arm/boot/dts/include/dt-bindings/interrupt-controller/irq.h \
+ arch/arm/boot/dts/rmobile-common.dtsi \
+ /media/extrahdd/AND3_KK_KJK_VIVALTOLTE_OPENSOURCE/PROD/VIVALTOLTE/SM-G313F_MEA_JT/android/kernel/eos2/3.10.17/arch/arm/boot/dts/include/dt-bindings/gpio/gpio.h \
+ /media/extrahdd/AND3_KK_KJK_VIVALTOLTE_OPENSOURCE/PROD/VIVALTOLTE/SM-G313F_MEA_JT/android/kernel/eos2/3.10.17/arch/arm/boot/dts/include/dt-bindings/input/input.h

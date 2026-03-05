@@ -1,0 +1,1 @@
+cmd_drivers/input/misc/built-in.o :=  /media/extrahdd/AND3_KK_KJK_VIVALTOLTE_OPENSOURCE/PROD/VIVALTOLTE/SM-G313F_MEA_JT/android/prebuilts/gcc/linux-x86/arm/arm-eabi-4.6/bin/arm-eabi-ld -EL    -r -o drivers/input/misc/built-in.o drivers/input/misc/d2153_onkey.o drivers/input/misc/keychord.o drivers/input/misc/uinput.o 

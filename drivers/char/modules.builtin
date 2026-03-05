@@ -1,0 +1,3 @@
+kernel/drivers/char/stm_tty.ko
+kernel/drivers/char/mtd_trace.ko
+kernel/drivers/char/composer/sh_mobile_composer.ko

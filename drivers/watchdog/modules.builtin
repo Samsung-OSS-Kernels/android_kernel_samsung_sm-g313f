@@ -1,0 +1,2 @@
+kernel/drivers/watchdog/rmu2_rwdt.ko
+kernel/drivers/watchdog/rmu2_rwdt_fiq.ko

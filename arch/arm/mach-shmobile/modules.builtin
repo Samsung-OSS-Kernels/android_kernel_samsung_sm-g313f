@@ -1,0 +1,6 @@
+kernel/arch/arm/mach-shmobile/setup-u2audio.ko
+kernel/arch/arm/mach-shmobile/setup-u2rcu.ko
+kernel/arch/arm/mach-shmobile/setup-u2csi2.ko
+kernel/arch/arm/mach-shmobile/setup-u2ion.ko
+kernel/arch/arm/mach-shmobile/setup-u2camera.ko
+kernel/arch/arm/mach-shmobile/setup-u2fb.ko

@@ -1,0 +1,1 @@
+cmd_drivers/mfd/built-in.o :=  /media/extrahdd/AND3_KK_KJK_VIVALTOLTE_OPENSOURCE/PROD/VIVALTOLTE/SM-G313F_MEA_JT/android/prebuilts/gcc/linux-x86/arm/arm-eabi-4.6/bin/arm-eabi-ld -EL    -r -o drivers/mfd/built-in.o drivers/mfd/d2153-core.o drivers/mfd/d2153-i2c.o drivers/mfd/d2153-irq.o drivers/mfd/d2153-hwsemp.o drivers/mfd/rt8973.o drivers/mfd/mfd-core.o 

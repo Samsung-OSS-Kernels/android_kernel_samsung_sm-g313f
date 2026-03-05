@@ -1,0 +1,1 @@
+cmd_drivers/video/r-mobile/panel/built-in.o :=  /media/extrahdd/AND3_KK_KJK_VIVALTOLTE_OPENSOURCE/PROD/VIVALTOLTE/SM-G313F_MEA_JT/android/prebuilts/gcc/linux-x86/arm/arm-eabi-4.6/bin/arm-eabi-ld -EL    -r -o drivers/video/r-mobile/panel/built-in.o drivers/video/r-mobile/panel/panel_hx8369b.o 

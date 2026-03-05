@@ -1,0 +1,1 @@
+cmd_sound/usb/6fire/built-in.o :=  rm -f sound/usb/6fire/built-in.o; /media/extrahdd/AND3_KK_KJK_VIVALTOLTE_OPENSOURCE/PROD/VIVALTOLTE/SM-G313F_MEA_JT/android/prebuilts/gcc/linux-x86/arm/arm-eabi-4.6/bin/arm-eabi-ar rcsD sound/usb/6fire/built-in.o

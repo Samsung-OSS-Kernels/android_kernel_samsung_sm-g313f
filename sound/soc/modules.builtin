@@ -1,0 +1,8 @@
+kernel/sound/soc/snd-soc-core.ko
+kernel/sound/soc/codecs/snd-soc-d2153.ko
+kernel/sound/soc/codecs/snd-soc-d2153-aad.ko
+kernel/sound/soc/codecs/snd-soc-sh-fsi-wireless-transciever.ko
+kernel/sound/soc/generic/snd-soc-simple-card.ko
+kernel/sound/soc/sh/snd-soc-fsi.ko
+kernel/sound/soc/sh/snd-soc-fsi-d2153.ko
+kernel/sound/soc/sh/snd-soc-audio-test.ko

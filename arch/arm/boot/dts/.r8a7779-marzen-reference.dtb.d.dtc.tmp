@@ -1,0 +1,1 @@
+arch/arm/boot/dts/r8a7779-marzen-reference.dtb: arch/arm/boot/dts/.r8a7779-marzen-reference.dtb.dts.tmp arch/arm/boot/dts/r8a7779.dtsi arch/arm/boot/dts/skeleton.dtsi

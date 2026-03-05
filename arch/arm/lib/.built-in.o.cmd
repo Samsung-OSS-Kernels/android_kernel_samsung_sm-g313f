@@ -1,0 +1,1 @@
+cmd_arch/arm/lib/built-in.o :=  rm -f arch/arm/lib/built-in.o; /media/extrahdd/AND3_KK_KJK_VIVALTOLTE_OPENSOURCE/PROD/VIVALTOLTE/SM-G313F_MEA_JT/android/prebuilts/gcc/linux-x86/arm/arm-eabi-4.6/bin/arm-eabi-ar rcsD arch/arm/lib/built-in.o

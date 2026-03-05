@@ -1,0 +1,1 @@
+r8a7790-lager.o: arch/arm/boot/dts/r8a7790-lager.dts

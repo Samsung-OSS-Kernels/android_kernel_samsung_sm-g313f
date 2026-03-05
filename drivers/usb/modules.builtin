@@ -1,0 +1,7 @@
+kernel/drivers/usb/usb-common.ko
+kernel/drivers/usb/gadget/udc-core.ko
+kernel/drivers/usb/gadget/libcomposite.ko
+kernel/drivers/usb/gadget/r8a66597-of.ko
+kernel/drivers/usb/gadget/r8a66597-udc.ko
+kernel/drivers/usb/gadget/usb_f_acm.ko
+kernel/drivers/usb/gadget/u_serial.ko

@@ -1,0 +1,1 @@
+cmd_net/ipv6/netfilter/nf_nat_ipv6.o := /media/extrahdd/AND3_KK_KJK_VIVALTOLTE_OPENSOURCE/PROD/VIVALTOLTE/SM-G313F_MEA_JT/android/prebuilts/gcc/linux-x86/arm/arm-eabi-4.6/bin/arm-eabi-ld -EL    -r -o net/ipv6/netfilter/nf_nat_ipv6.o net/ipv6/netfilter/nf_nat_l3proto_ipv6.o net/ipv6/netfilter/nf_nat_proto_icmpv6.o 

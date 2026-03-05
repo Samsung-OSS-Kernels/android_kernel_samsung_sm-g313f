@@ -1,0 +1,1 @@
+cmd_drivers/sh/intc/built-in.o :=  /media/extrahdd/AND3_KK_KJK_VIVALTOLTE_OPENSOURCE/PROD/VIVALTOLTE/SM-G313F_MEA_JT/android/prebuilts/gcc/linux-x86/arm/arm-eabi-4.6/bin/arm-eabi-ld -EL    -r -o drivers/sh/intc/built-in.o drivers/sh/intc/access.o drivers/sh/intc/chip.o drivers/sh/intc/core.o drivers/sh/intc/handle.o drivers/sh/intc/irqdomain.o drivers/sh/intc/virq.o 

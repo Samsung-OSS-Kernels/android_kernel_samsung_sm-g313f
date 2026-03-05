@@ -1,0 +1,3 @@
+kernel/sound/soc/sh/snd-soc-fsi.ko
+kernel/sound/soc/sh/snd-soc-fsi-d2153.ko
+kernel/sound/soc/sh/snd-soc-audio-test.ko
